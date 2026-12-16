@@ -1,0 +1,43 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-cinnamon-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-cinnamon-tweaks\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/bin/voidbr-cinnamon-tweaks:118
+msgid "Aparência, janelas, painel, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "Apariencia, ventanas, panel, fondo de pantalla, áreas de trabajo, teclado y ratón"
+
+#: usr/bin/voidbr-cinnamon-tweaks:119
+msgid "📊 Painel"
+msgstr "📊 Panel"
+
+#: usr/bin/voidbr-cinnamon-tweaks:120
+msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
+msgstr "Cambiar solo (presentación de imágenes de Cinnamon)"
+
+#: usr/bin/voidbr-cinnamon-tweaks:142
+msgid "Volta ao Cinnamon original: os valores de fábrica do Cinnamon, sem nada do VoidBR."
+msgstr "Vuelve al Cinnamon original: los valores de fábrica de Cinnamon, sin nada de VoidBR."
+
+#: usr/bin/voidbr-cinnamon-tweaks:144
+msgid "Volta ao visual VoidBR completo: tema, painel, applets e papel de parede."
+msgstr "Vuelve al aspecto completo de VoidBR: tema, panel, applets y fondo."
+
+#: usr/bin/voidbr-cinnamon-tweaks:145
+msgid "Todas as configurações do Cinnamon (dconf /org/cinnamon/) voltam aos valores de fábrica, na hora: tema, painel, applets e papel de parede. Para voltar, use o botão Padrão VoidBR. As configurações atuais ficam guardadas em ~/.voidbr-skel-backup-<data>."
+msgstr "Todas las configuraciones de Cinnamon (dconf /org/cinnamon/) vuelven a los valores de fábrica, al instante: tema, panel, applets y fondo. Para volver, use el botón Predeterminado de VoidBR. Las configuraciones actuales se guardan en ~/.voidbr-skel-backup-<fecha>."
+
+#: usr/bin/voidbr-cinnamon-tweaks:272
+msgid "não consegui ler o dconf do /etc/skel."
+msgstr "no pude leer el dconf de /etc/skel."
